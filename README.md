@@ -1,8 +1,10 @@
 # EasyServers
 
-**Velocity** · Java 21 · v1.1.0 · [nob_boy](https://github.com/nobboym)
+**Minecraft Velocity plugin** · Java 21 · v1.1.0 · [nob_boy](https://github.com/nobboym)
 
-Route players to backend servers and manage queues at the proxy. Each server ID becomes a command. Its aliases share the same queue, so players keep their place when they use another alias.
+[Download the latest JAR](https://github.com/nobboym/EasyServers/releases/latest) · [Commands, permissions and API](REFERENCE.md) · [All plugins](https://github.com/nobboym)
+
+**Server switching, queue priorities and direct routing.** Route players to backend servers and manage queues at the proxy. Each server ID becomes a command. Its aliases share the same queue, so players keep their place when they use another alias.
 
 ## Using EasyServers
 

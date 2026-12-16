@@ -32,7 +32,7 @@ import java.util.concurrent.TimeUnit;
         id = "easyservers",
         name = "EasyServers",
         version = "1.1.0",
-        description = "GamePluse game commands and queues",
+        description = "Server switching and priority queues for Velocity",
         authors = {"nob_boy"})
 public final class EasyServers {
     private final ProxyServer proxy;
